@@ -1,6 +1,5 @@
 # T37 - Warehouse network down
 
-- Category: Network
 - Priority: High
 
 ## Requester description
@@ -19,10 +18,8 @@ Faulty patch cable on the warehouse switch uplink.
 
 Reseated the cable and moved it to a spare port, then verified connectivity from 2 PCs and 1 scanner.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/02-t37-warehouse-network-down.png](../../evidence/02-t37-warehouse-network-down.png)

@@ -1,6 +1,5 @@
 # T48 - Finance department lost network and internet access
 
-- Category: Network
 - Priority: High
 
 ## Requester description
@@ -19,10 +18,8 @@ Switch stopped responding after a brief power interruption.
 
 Restarted the switch and confirmed network and internet access were restored for the department.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/13-t48-finance-network-internet-access.png](../../evidence/13-t48-finance-network-internet-access.png)

@@ -31,7 +31,9 @@ This document describes the intended setup for the **Omar IT Lab** ManageEngine 
 - Requesters: 5 fictional requester accounts using `@omaritlab.local` addresses (fictional users).
 - Requester names shown in screenshots are fictional lab identities.
 
-## Category tree (intended)
+## Category tree (configured)
+
+Categories configured in the lab (not claimed as attached on every ticket record in the screenshots):
 
 | Category | Example use |
 |----------|-------------|
@@ -52,11 +54,11 @@ This document describes the intended setup for the **Omar IT Lab** ManageEngine 
 | Normal | 4 h | 1 day |
 | Low | 8 h | 2 days |
 
-## Closure code
+## Closure
 
-Tickets in this lab were closed with closure code **Success** (recorded in the ticket case studies in this repo).
+The ticket list/Conversations screenshots show the tickets as closed with first-contact resolution (FCR). A closure-code field is not shown in the available screenshots.
 
 ## Ticket record fields (status)
 
-The exported/screenshotted ticket list confirms: ID, subject, requester (fictional), technician, status (Closed), and due-by date.  
+The exported/screenshotted ticket list confirms: ID, subject, requester (fictional), technician, status (Closed, FCR shown in screenshots), and due-by date.  
 Not claimed as completed for every ticket: Site, Group, and Category field attachment inside the tool. Resolution timestamps are not recorded in this repo.

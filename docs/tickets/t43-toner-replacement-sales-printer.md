@@ -1,6 +1,5 @@
 # T43 - Toner replacement for Sales printer
 
-- Category: Printers
 - Priority: Low
 
 ## Requester description
@@ -19,10 +18,8 @@ Consumable reached end of life.
 
 Replaced the toner cartridge from stock, printed a test page, confirmed print quality with the user, and updated the consumables log.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/08-t43-toner-replacement-sales-printer.png](../../evidence/08-t43-toner-replacement-sales-printer.png)

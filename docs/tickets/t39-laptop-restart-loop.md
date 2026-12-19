@@ -1,6 +1,5 @@
 # T39 - Laptop stuck in restart loop after Windows update
 
-- Category: Hardware
 - Priority: Medium
 
 ## Requester description
@@ -19,10 +18,8 @@ Faulty cumulative update.
 
 Uninstalled the latest cumulative update in WinRE, ran SFC and DISM (no errors), paused updates for 7 days, and confirmed file access with the user.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/04-t39-laptop-restart-loop.png](../../evidence/04-t39-laptop-restart-loop.png)

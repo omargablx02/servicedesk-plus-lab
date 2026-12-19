@@ -1,6 +1,5 @@
 # T41 - Shared folder access for Finance
 
-- Category: Access
 - Priority: Normal
 
 ## Requester description
@@ -19,10 +18,8 @@ The user was not in the required security group.
 
 Added the user to the Finance-Reporting security group, mapped the share, and verified write access with a test file.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/06-t41-shared-folder-access-finance.png](../../evidence/06-t41-shared-folder-access-finance.png)

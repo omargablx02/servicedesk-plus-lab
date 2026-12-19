@@ -1,6 +1,5 @@
 # T42 - New joiner account setup, Finance
 
-- Category: Microsoft 365 / Access
 - Priority: Normal
 
 ## Requester description
@@ -19,10 +18,8 @@ Standard onboarding request.
 
 Created the AD account from the standard Finance template, assigned the Microsoft 365 Business Basic licence, provisioned mailbox and Finance folder permissions, and handed credentials to the line manager.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/07-t42-new-joiner-finance.png](../../evidence/07-t42-new-joiner-finance.png)

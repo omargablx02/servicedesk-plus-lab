@@ -1,6 +1,5 @@
 # T38 - Two warehouse cameras offline
 
-- Category: CCTV
 - Priority: High
 
 ## Requester description
@@ -19,10 +18,8 @@ PoE injector unplugged during rack maintenance.
 
 Reconnected the PoE injector, restored streams, and verified recording on both channels.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/03-t38-two-warehouse-cameras-offline.png](../../evidence/03-t38-two-warehouse-cameras-offline.png)

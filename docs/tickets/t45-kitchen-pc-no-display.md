@@ -1,6 +1,5 @@
 # T45 - Kitchen PC powers on but shows no display
 
-- Category: Hardware
 - Priority: Medium
 
 ## Requester description
@@ -19,10 +18,8 @@ RAM modules not seated properly, poor contact.
 
 Cleaned and reseated RAM modules (tested one module at a time), confirmed display/keyboard/mouse/Windows boot, returned the unit, and confirmed with the user.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/10-t45-kitchen-pc-no-display.png](../../evidence/10-t45-kitchen-pc-no-display.png)

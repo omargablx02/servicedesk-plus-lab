@@ -1,6 +1,5 @@
 # T46 - Salesforce sign-in blocked, verification code rejected
 
-- Category: Access
 - Priority: Medium
 
 ## Requester description
@@ -19,10 +18,8 @@ The user changed phones, so the old verification method stopped working.
 
 Reset the verification method, generated a temporary code, and confirmed the user signed in, registered the new phone, and accessed their cases.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/11-t46-salesforce-sign-in-verification.png](../../evidence/11-t46-salesforce-sign-in-verification.png)

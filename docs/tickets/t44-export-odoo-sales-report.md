@@ -1,6 +1,5 @@
 # T44 - How to export monthly sales report from Odoo
 
-- Category: ERP
 - Priority: Low
 
 ## Requester description
@@ -19,10 +18,8 @@ How-to request, no fault.
 
 Showed the Sales reporting filters and export to XLS option, sent a short written guide, and confirmed the user could run the export.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/09-t44-export-odoo-sales-report.png](../../evidence/09-t44-export-odoo-sales-report.png)

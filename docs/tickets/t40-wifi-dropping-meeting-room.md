@@ -1,6 +1,5 @@
 # T40 - Wi-Fi dropping in Meeting Room 2
 
-- Category: Network
 - Priority: Medium
 
 ## Requester description
@@ -19,10 +18,8 @@ Channel overlap on the access point.
 
 Moved the access point to a non-overlapping 5GHz channel, updated firmware, ran a 20 minute ping test (0% loss), and confirmed with the user.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/05-t40-wifi-dropping-meeting-room.png](../../evidence/05-t40-wifi-dropping-meeting-room.png)

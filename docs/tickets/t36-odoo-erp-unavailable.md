@@ -1,6 +1,5 @@
 # T36 - Odoo ERP not accessible for Finance team
 
-- Category: ERP
 - Priority: High
 
 ## Requester description
@@ -19,10 +18,8 @@ Odoo service stopped after a server restart.
 
 Restarted the Odoo service, validated login for 2 users, and monitored for 15 minutes.
 
-## Closure code
+## Closure
 
-Success
-
-## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
 
 - Ticket screenshot: [../../evidence/01-t36-odoo-erp-unavailable.png](../../evidence/01-t36-odoo-erp-unavailable.png)

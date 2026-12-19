@@ -1,11 +1,10 @@
 # T47 - Fingerprint attendance device down, employees cannot clock in
 
-- Category: Hardware / Network
 - Priority: High
 
 ## Requester description
 
-HR reported that the fingerprint attendance device is not working and no employee can clock in. Attendance recording is stopped for the whole company. Reported by phone.
+HR reported that the fingerprint attendance device is not working and employees at the site could not clock in. Attendance recording was stopped at the site. Reported by phone.
 
 ## What was checked
 
@@ -19,9 +18,9 @@ Faulty termination on the attendance device cable.
 
 Cut off and re-crimped the cable at both ends; confirmed the device came back up and worked.
 
-## Closure code
+## Closure
 
-Success
+Closed with first-contact resolution (FCR) (status shown in screenshot).
 
 ## Screenshot
 
