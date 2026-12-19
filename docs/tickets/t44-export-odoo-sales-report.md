@@ -20,6 +20,8 @@ Showed the Sales reporting filters and export to XLS option, sent a short writte
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/09-t44-export-odoo-sales-report.png](../../evidence/09-t44-export-odoo-sales-report.png)

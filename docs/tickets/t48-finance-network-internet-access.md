@@ -20,6 +20,8 @@ Restarted the switch and confirmed network and internet access were restored for
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/13-t48-finance-network-internet-access.png](../../evidence/13-t48-finance-network-internet-access.png)

@@ -20,6 +20,8 @@ Restarted the Odoo service, validated login for 2 users, and monitored for 15 mi
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/01-t36-odoo-erp-unavailable.png](../../evidence/01-t36-odoo-erp-unavailable.png)

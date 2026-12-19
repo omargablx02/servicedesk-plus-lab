@@ -20,6 +20,8 @@ Created the AD account from the standard Finance template, assigned the Microsof
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/07-t42-new-joiner-finance.png](../../evidence/07-t42-new-joiner-finance.png)

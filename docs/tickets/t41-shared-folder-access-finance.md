@@ -20,6 +20,8 @@ Added the user to the Finance-Reporting security group, mapped the share, and ve
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/06-t41-shared-folder-access-finance.png](../../evidence/06-t41-shared-folder-access-finance.png)

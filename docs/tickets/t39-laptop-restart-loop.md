@@ -20,6 +20,8 @@ Uninstalled the latest cumulative update in WinRE, ran SFC and DISM (no errors),
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/04-t39-laptop-restart-loop.png](../../evidence/04-t39-laptop-restart-loop.png)

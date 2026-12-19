@@ -20,6 +20,8 @@ Reconnected the PoE injector, restored streams, and verified recording on both c
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/03-t38-two-warehouse-cameras-offline.png](../../evidence/03-t38-two-warehouse-cameras-offline.png)

@@ -20,6 +20,8 @@ Moved the access point to a non-overlapping 5GHz channel, updated firmware, ran 
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/05-t40-wifi-dropping-meeting-room.png](../../evidence/05-t40-wifi-dropping-meeting-room.png)

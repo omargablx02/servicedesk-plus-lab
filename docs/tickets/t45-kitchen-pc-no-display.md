@@ -20,6 +20,8 @@ Cleaned and reseated RAM modules (tested one module at a time), confirmed displa
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/10-t45-kitchen-pc-no-display.png](../../evidence/10-t45-kitchen-pc-no-display.png)

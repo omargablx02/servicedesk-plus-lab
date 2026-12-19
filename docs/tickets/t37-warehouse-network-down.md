@@ -20,6 +20,8 @@ Reseated the cable and moved it to a spare port, then verified connectivity from
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/02-t37-warehouse-network-down.png](../../evidence/02-t37-warehouse-network-down.png)

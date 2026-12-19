@@ -20,6 +20,8 @@ Reset the verification method, generated a temporary code, and confirmed the use
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/11-t46-salesforce-sign-in-verification.png](../../evidence/11-t46-salesforce-sign-in-verification.png)

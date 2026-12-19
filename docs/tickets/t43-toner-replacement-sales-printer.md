@@ -20,6 +20,8 @@ Replaced the toner cartridge from stock, printed a test page, confirmed print qu
 
 ## Closure
 
-Closed with first-contact resolution (FCR) (status shown in screenshot).## Screenshot
+Closed with first-contact resolution (FCR) (status shown in screenshot).
+
+## Screenshot
 
 - Ticket screenshot: [../../evidence/08-t43-toner-replacement-sales-printer.png](../../evidence/08-t43-toner-replacement-sales-printer.png)
