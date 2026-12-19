@@ -1,36 +1,28 @@
 # T39 - Laptop stuck in restart loop after Windows update
 
-- Ticket ID: 39
-- Category: Hardware (intended)
+- Category: Hardware
 - Priority: Medium
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/04-t39-laptop-restart-loop.png](../../evidence/04-t39-laptop-restart-loop.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Laptop was stuck in a restart loop after a Windows update.
+Laptop restarts repeatedly after the latest Windows update and cannot reach the desktop. Sales files unreachable.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Booted into WinRE and uninstalled the latest cumulative update. Ran SFC and DISM with no errors, then paused updates for 7 days and confirmed with the user that files were accessible.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Faulty cumulative update.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Uninstalled the latest cumulative update in WinRE, ran SFC and DISM (no errors), paused updates for 7 days, and confirmed file access with the user.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/04-t39-laptop-restart-loop.png](../../evidence/04-t39-laptop-restart-loop.png)

@@ -1,36 +1,28 @@
 # T44 - How to export monthly sales report from Odoo
 
-- Ticket ID: 44
-- Category: ERP (intended)
+- Category: ERP
 - Priority: Low
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/09-t44-export-odoo-sales-report.png](../../evidence/09-t44-export-odoo-sales-report.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-User requested guidance on how to export a monthly sales report from Odoo.
+Needs the steps to export the monthly sales report from Odoo to Excel.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Walked the user through the Sales reporting view, showed the filters and the export to XLS option, and sent a short written guide. Confirmed the user could run it themselves.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+How-to request, no fault.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Showed the Sales reporting filters and export to XLS option, sent a short written guide, and confirmed the user could run the export.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/09-t44-export-odoo-sales-report.png](../../evidence/09-t44-export-odoo-sales-report.png)

@@ -1,36 +1,28 @@
 # T40 - Wi-Fi dropping in Meeting Room 2
 
-- Ticket ID: 40
-- Category: Network (intended)
+- Category: Network
 - Priority: Medium
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/05-t40-wifi-dropping-meeting-room.png](../../evidence/05-t40-wifi-dropping-meeting-room.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Wi-Fi was dropping in Meeting Room 2.
+Wi-Fi disconnects every few minutes in Meeting Room 2. Users on video calls get dropped.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Checked the access point serving Meeting Room 2 and found its 5GHz channel overlapped with the neighbouring access point. Moved it to a non-overlapping channel and updated the firmware. Ran a 20 minute ping test with 0% loss and confirmed with the user.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Channel overlap on the access point.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Moved the access point to a non-overlapping 5GHz channel, updated firmware, ran a 20 minute ping test (0% loss), and confirmed with the user.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/05-t40-wifi-dropping-meeting-room.png](../../evidence/05-t40-wifi-dropping-meeting-room.png)

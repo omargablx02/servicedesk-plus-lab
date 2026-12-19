@@ -1,36 +1,28 @@
-# T38 - Two warehouse cameras offline (CAM-07/CAM-08)
+# T38 - Two warehouse cameras offline
 
-- Ticket ID: 38
-- Category: CCTV (intended)
+- Category: CCTV
 - Priority: High
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/03-t38-two-warehouse-cameras-offline.png](../../evidence/03-t38-two-warehouse-cameras-offline.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Two warehouse cameras (CAM-07 and CAM-08) were offline.
+Cameras CAM-07 and CAM-08 show no signal on the NVR since last night. Coverage gap at the loading bay.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Checked CAM-07 and CAM-08 on the NVR (both had no link). Found their PoE injector unplugged during rack cleanup. Reconnected it and verified streams and recording on both channels.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+PoE injector unplugged during rack maintenance.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Reconnected the PoE injector, restored streams, and verified recording on both channels.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/03-t38-two-warehouse-cameras-offline.png](../../evidence/03-t38-two-warehouse-cameras-offline.png)

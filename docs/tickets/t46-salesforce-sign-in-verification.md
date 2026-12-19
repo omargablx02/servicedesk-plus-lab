@@ -1,36 +1,28 @@
-# T46 - Salesforce sign-in blocked - verification code rejected
+# T46 - Salesforce sign-in blocked, verification code rejected
 
-- Ticket ID: 46
-- Category: Access / Application (intended)
+- Category: Access
 - Priority: Medium
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/11-t46-salesforce-sign-in-verification.png](../../evidence/11-t46-salesforce-sign-in-verification.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Salesforce sign-in was blocked because the verification code was rejected.
+Customer service user cannot sign in to Salesforce. The verification code is rejected every time, so the user cannot reach their cases or customer records. Reported by phone.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Verified the user's identity, then checked the account in Salesforce Setup. Found the verification method was still tied to the user's old phone. Reset the verification method and generated a temporary code. Confirmed the user signed in, registered the new phone, and regained access to their cases.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+The user changed phones, so the old verification method stopped working.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Reset the verification method, generated a temporary code, and confirmed the user signed in, registered the new phone, and accessed their cases.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/11-t46-salesforce-sign-in-verification.png](../../evidence/11-t46-salesforce-sign-in-verification.png)

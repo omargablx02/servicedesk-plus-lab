@@ -1,36 +1,28 @@
 # T41 - Shared folder access for Finance
 
-- Ticket ID: 41
-- Category: Access (intended)
+- Category: Access
 - Priority: Normal
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/06-t41-shared-folder-access-finance.png](../../evidence/06-t41-shared-folder-access-finance.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Finance user requested access to a shared folder.
+Needs read and write access to the Finance shared folder for month-end reporting.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Confirmed the request with the department head, added the user to the Finance-Reporting security group, mapped the share on the PC, and verified write access with a test file.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+The user was not in the required security group.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Added the user to the Finance-Reporting security group, mapped the share, and verified write access with a test file.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/06-t41-shared-folder-access-finance.png](../../evidence/06-t41-shared-folder-access-finance.png)

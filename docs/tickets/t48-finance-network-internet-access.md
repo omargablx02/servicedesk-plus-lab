@@ -1,36 +1,28 @@
 # T48 - Finance department lost network and internet access
 
-- Ticket ID: 48
-- Category: Network (intended)
+- Category: Network
 - Priority: High
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/13-t48-finance-network-internet-access.png](../../evidence/13-t48-finance-network-internet-access.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Finance department lost network and internet access.
+The Finance department lost network and internet access. Ping attempts to computers in the department received no response. The switch was powered on when checked.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Went to the Finance department. The switch was powered on but the department had no connectivity and pings to department computers got no response. Restarted the switch and confirmed network and internet access returned.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Switch stopped responding after a brief power interruption.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Restarted the switch and confirmed network and internet access were restored for the department.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/13-t48-finance-network-internet-access.png](../../evidence/13-t48-finance-network-internet-access.png)

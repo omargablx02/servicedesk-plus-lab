@@ -1,36 +1,28 @@
-# T47 - Fingerprint attendance device down - employees unable to clock in
+# T47 - Fingerprint attendance device down, employees cannot clock in
 
-- Ticket ID: 47
-- Category: Hardware / Network (intended)
+- Category: Hardware / Network
 - Priority: High
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/12-t47-fingerprint-attendance-device-down.png](../../evidence/12-t47-fingerprint-attendance-device-down.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Fingerprint attendance device was down; employees were unable to clock in.
+HR reported that the fingerprint attendance device is not working and no employee can clock in. Attendance recording is stopped for the whole company. Reported by phone.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Went to the device and found a fault in its cable. Cut off the cable end and re-crimped the cable at both ends. Confirmed the device came back up and worked again.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Faulty termination on the attendance device cable.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Cut off and re-crimped the cable at both ends; confirmed the device came back up and worked.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/12-t47-fingerprint-attendance-device-down.png](../../evidence/12-t47-fingerprint-attendance-device-down.png)

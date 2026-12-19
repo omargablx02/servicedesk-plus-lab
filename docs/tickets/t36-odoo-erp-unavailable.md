@@ -1,36 +1,28 @@
 # T36 - Odoo ERP not accessible for Finance team
 
-- Ticket ID: 36
-- Category: ERP (intended)
+- Category: ERP
 - Priority: High
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/01-t36-odoo-erp-unavailable.png](../../evidence/01-t36-odoo-erp-unavailable.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Odoo ERP was not accessible for the Finance team (reported as unavailable).
+Since 09:15 all Finance users get "Service Unavailable" when opening Odoo. 6 users affected. Month-end closing blocked.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Checked the Odoo service on the ERP server (the service was stopped). Restarted it and validated login for 2 users, then monitored for 15 minutes.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Odoo service stopped after a server restart.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Restarted the Odoo service, validated login for 2 users, and monitored for 15 minutes.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/01-t36-odoo-erp-unavailable.png](../../evidence/01-t36-odoo-erp-unavailable.png)

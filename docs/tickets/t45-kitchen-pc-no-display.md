@@ -1,36 +1,28 @@
 # T45 - Kitchen PC powers on but shows no display
 
-- Ticket ID: 45
-- Category: Hardware (intended)
+- Category: Hardware
 - Priority: Medium
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/10-t45-kitchen-pc-no-display.png](../../evidence/10-t45-kitchen-pc-no-display.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Kitchen PC powered on but showed no display.
+User from the kitchen department reports the PC powers on but there is no display, and the mouse and keyboard are not detected. Unit brought to IT for diagnosis.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Opened the unit and tested the RAM. Cleaned the module contacts, reseated both modules in the correct slots, and tested one module at a time. Display came back, keyboard and mouse were detected, and Windows booted. Returned the unit and confirmed the user could work.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+RAM modules not seated properly, poor contact.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Cleaned and reseated RAM modules (tested one module at a time), confirmed display/keyboard/mouse/Windows boot, returned the unit, and confirmed with the user.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/10-t45-kitchen-pc-no-display.png](../../evidence/10-t45-kitchen-pc-no-display.png)

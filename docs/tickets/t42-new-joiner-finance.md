@@ -1,36 +1,28 @@
-# T42 - New joiner account setup - Finance (AD/M365/mailbox/folder access)
+# T42 - New joiner account setup, Finance
 
-- Ticket ID: 42
-- Category: Microsoft 365 / Access (intended)
+- Category: Microsoft 365 / Access
 - Priority: Normal
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/07-t42-new-joiner-finance.png](../../evidence/07-t42-new-joiner-finance.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-New joiner (Finance) needed account setup (AD/M365 mailbox/folder access).
+New finance assistant starts Sunday. Needs AD account, Microsoft 365 mailbox and Finance folder access.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Created the AD account from the standard Finance template, assigned the Microsoft 365 Business Basic licence, provisioned the mailbox and Finance folder permissions, and handed the credentials to the line manager.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Standard onboarding request.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Created the AD account from the standard Finance template, assigned the Microsoft 365 Business Basic licence, provisioned mailbox and Finance folder permissions, and handed credentials to the line manager.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/07-t42-new-joiner-finance.png](../../evidence/07-t42-new-joiner-finance.png)

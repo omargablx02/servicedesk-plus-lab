@@ -1,36 +1,28 @@
 # T43 - Toner replacement for Sales printer
 
-- Ticket ID: 43
-- Category: Printers (intended)
+- Category: Printers
 - Priority: Low
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/08-t43-toner-replacement-sales-printer.png](../../evidence/08-t43-toner-replacement-sales-printer.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Sales printer needed toner replacement.
+Sales floor printer shows a low toner warning. Requesting a replacement cartridge.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Replaced the toner cartridge from stock, printed a test page, confirmed print quality with the user, and updated the consumables log.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Consumable reached end of life.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Replaced the toner cartridge from stock, printed a test page, confirmed print quality with the user, and updated the consumables log.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/08-t43-toner-replacement-sales-printer.png](../../evidence/08-t43-toner-replacement-sales-printer.png)

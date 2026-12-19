@@ -1,6 +1,6 @@
 # Lab configuration (intended)
 
-This document describes the intended setup for the **Omar IT Lab** ManageEngine ServiceDesk Plus Cloud lab (fictional company, built for practice). It reflects the configuration plan for the lab; it does **not** claim that every ticket record already has Site, Group, Category, or work notes attached.
+This document describes the intended setup for the **Omar IT Lab** ManageEngine ServiceDesk Plus Cloud lab (fictional company, built for practice). It reflects the configuration plan for the lab; it does **not** claim that every ticket record already has Site, Group, or Category attached.
 
 ## Environment
 
@@ -52,14 +52,11 @@ This document describes the intended setup for the **Omar IT Lab** ManageEngine 
 | Normal | 4 h | 1 day |
 | Low | 8 h | 2 days |
 
-## Closure codes (intended)
+## Closure code
 
-The lab was planned to use closure codes when closing tickets (for example: Resolved, User guidance, Request fulfilled, Hardware fixed/replaced). 
-
-- Closure code used per ticket: **[to confirm / not recorded in this repo]**.
-- Work notes per ticket: **[to confirm / not recorded in this repo]**. The owner plans to re-take a few screenshots showing technician work notes and closure codes; placeholders should be used until those images are added.
+Tickets in this lab were closed with closure code **Success** (recorded in the ticket case studies in this repo).
 
 ## Ticket record fields (status)
 
 The exported/screenshotted ticket list confirms: ID, subject, requester (fictional), technician, status (Closed), and due-by date.  
-Not claimed as completed for every ticket: Site, Group, Category, work notes, closure code, and actual time to resolve.
+Not claimed as completed for every ticket: Site, Group, and Category field attachment inside the tool. Resolution timestamps are not recorded in this repo.

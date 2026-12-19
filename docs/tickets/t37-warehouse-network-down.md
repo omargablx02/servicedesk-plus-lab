@@ -1,36 +1,28 @@
 # T37 - Warehouse network down
 
-- Ticket ID: 37
-- Category: Network (intended)
+- Category: Network
 - Priority: High
-- Status: Closed
-- Source: simulated lab ticket in ManageEngine ServiceDesk Plus (Omar IT Lab, fictional). No production impact.
 
-## Evidence
+## Requester description
 
-- Ticket screenshot: [../../evidence/02-t37-warehouse-network-down.png](../../evidence/02-t37-warehouse-network-down.png)
-- Work notes / closure-code screenshot: [to add - owner will re-take screenshot showing technician work notes and closure code]
-
-## Symptom
-
-Warehouse network was down.
+No network access on the warehouse floor since 08:40. 4 PCs and 2 handheld scanners offline. Stock counting stopped.
 
 ## What was checked
 
-- [to confirm - not recorded in this repo]
+Found the uplink port on the warehouse switch down. Reseated the cable and moved it to a spare port (link came up). Verified connectivity from 2 PCs and 1 scanner.
 
 ## Root cause
 
-- [to confirm - not recorded in this repo]
+Faulty patch cable on the warehouse switch uplink.
 
 ## Fix
 
-- [to confirm - not recorded in this repo]
+Reseated the cable and moved it to a spare port, then verified connectivity from 2 PCs and 1 scanner.
 
 ## Closure code
 
-- [to confirm - not recorded in this repo]
+Success
 
-## Time to resolve
+## Screenshot
 
-- [to confirm - not recorded in this repo]
+- Ticket screenshot: [../../evidence/02-t37-warehouse-network-down.png](../../evidence/02-t37-warehouse-network-down.png)
