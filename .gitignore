@@ -1,0 +1,5 @@
+# Sensitive/local
+*RECOVERY-CODES*.txt
+*.env
+*.secret
+
